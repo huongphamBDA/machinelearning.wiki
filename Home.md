@@ -1,4 +1,4 @@
-# Machine Learning Engineering Project - Predicting Baseball HomeTeamWins
+# Machine Learning Engineering Project - Predict Whether Baseball Home Team Wins
 ## by Jenny Huong Pham
 
 Please see the content on the right. 
