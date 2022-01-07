@@ -2,7 +2,7 @@
 
 * I handled 119 features initially and narrowed it down to 32 after doing feature inspection and feature correlation.
 
-* output folder has 1,644 tables and HTML images
+* Output folder has 1,644 tables and HTML images
 
 * In the future I will calculate the feature importance for categorical features. I can get more features from the original table. For example, the stats table looks like a good one. It has information about the team members such as salary and experience. (There is a con for doing this, however. If I join it with other tables, it will reduce the row number significantly after the join.) 
 
