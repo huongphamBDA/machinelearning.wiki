@@ -6,4 +6,4 @@
 
 * In the future I will calculate the feature importance for categorical features. I can get more features from the original table. For example, the stats table looks like a good one. It has information about the team members such as salary and experience. (There is a con for doing this, however. If I join it with other tables, it will reduce the row number significantly after the join.) 
 
-* I can also revisit the streak_diff feature to assess a target leakage in this variable. It has a very high feature importance index and needs to be examined. 
+* I can also revisit the streak_diff feature to assess a target leakage in this variable. It has a very high feature importance index and could be examined. 
