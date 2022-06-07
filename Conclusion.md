@@ -1,4 +1,4 @@
-* I must say that baseball is a great topic because it allowed me to work with big and diverse data. I started knowing nothing about baseball and focused more on the technical part of feature engineering and machine learning model creation and evaluation. In reality, if we know about the subject and combine our machine learning skills with our domain knowledge, we would become a lot more effective in building prediction models.
+* I must say that baseball is a great topic because it allowed me to work with big and diverse data. I started knowing little about baseball and focused more on the technical part of feature engineering and machine learning model creation and evaluation. In reality, if we know about the subject and combine our machine learning skills with our domain knowledge, we would become a lot more effective in building prediction models.
 
 * I handled 119 features initially and narrowed it down to 32 after doing feature inspection and feature correlation.
 
